@@ -1,199 +1,27 @@
-<div align="center">
+# 💫 About Me:
+### 🌸 About Me<br><br>- 💻 Building technology that makes everyday problems easier to solve.<br>- 🤖 Passionate about Artificial Intelligence, Data Science and Software Development.<br>- 🚀 Constantly exploring new technologies and creating meaningful projects.<br>- 🤝 Love collaborating, learning and sharing knowledge with the developer community.<br>- ⚡ Believe that consistency and curiosity build better developers.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,50:4C1D95,100:7F5AF0&height=260&section=header&text=Hi,%20I'm%20Khushi&fontSize=60&fontColor=FFFFFF&animation=twinkling&fontAlignY=35&desc=Building%20solutions%20that%20are%20simple,%20useful,%20and%20built%20to%20last.&descAlignY=55&descSize=19&descColor=D8C9FF" width="100%"/>
 
-<br/>
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/khushi-krishna-1a4993378) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:khushikrishna212@gmail.com) 
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=7F5AF0&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+Enthusiast;Machine+Learning+%7C+Data+Analytics;Full-Stack+%26+Software+Development;Open+Source+Contributor;Turning+Ideas+Into+Impact." alt="Typing SVG" />
+# 💻 Tech Stack:
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=flat&logo=markdown&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=flat&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=flat&logo=render&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=flat&logo=google-cloud&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=flat&logo=bootstrap&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=flat&logo=streamlit&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=flat&logo=spring&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=flat&logo=anaconda&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat&logo=express&logoColor=%2361DAFB) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=flat&logo=Apache%20Maven&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=flat&logo=firebase&logoColor=ffcd34) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat&logo=TensorFlow&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=flat&logo=Keras&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=flat&logo=scipy&logoColor=%white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white) ![Testing-Library](https://img.shields.io/badge/-TestingLibrary-%23E33332?style=flat&logo=testing-library&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=flat&logo=githubactions&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=flat&logo=firefox&logoColor=#FF7139) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=flat&logo=powerbi&logoColor=black)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=khushi325&theme=aura&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=khushi325&theme=aura&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=khushi325&theme=aura&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-<br/><br/>
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=khushi325&theme=default&no-frame=false&no-bg=false&margin-w=4)
 
-<a href="https://github.com/khushi325"><img src="https://img.shields.io/badge/GitHub-khushi325-7F5AF0?style=for-the-badge&logo=github&logoColor=white&labelColor=0D0D0D" /></a>
-<a href="khushikrishna212@gmail.com"><img src="https://img.shields.io/badge/Email-Reach%20Out-7F5AF0?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D0D0D" /></a>
-<a href="www.linkedin.com/in/khushi-krishna-1a4993378"><img src="https://img.shields.io/badge/LinkedIn-Connect-7F5AF0?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D0D0D" /></a>
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-<br/>
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" width="100%"/>
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=khushi325&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
-</div>
+---
+[![](https://komarev.com/ghpvc/?username=khushi325&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<br/>
-
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Sparkling%20Heart.png" width="30"/> About Me
-
-<table align="center" width="100%">
-<tr>
-<td>
-
-I'm **Khushi Krishna** — a developer who lives at the intersection of **Artificial Intelligence**, **Machine Learning**, and **thoughtful software engineering**.
-
-I approach every problem the same way: understand it deeply, strip away the noise, and build something clean, efficient, and lasting. Whether it's a predictive ML model or a full-stack application, I care about **craft** as much as function.
-
-I'm constantly exploring **Data Analytics**, refining my engineering instincts, and contributing to **Open Source** — because I believe the best software is built in the open, with others.
-
-<div align="center">
-
-`Curious by nature` &nbsp;•&nbsp; `Precise by habit` &nbsp;•&nbsp; `Driven by impact`
-
-</div>
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" width="30"/> Tech Arsenal
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,cpp,c,js,html,css,react,nodejs,mysql,git,github,vscode,linux,figma&theme=dark&perline=8" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Machine%20Learning-0D0D0D?style=for-the-badge&logoColor=7F5AF0&labelColor=0D0D0D&color=1A1A1A"/>
-<img src="https://img.shields.io/badge/Data%20Analytics-0D0D0D?style=for-the-badge&logoColor=7F5AF0&labelColor=0D0D0D&color=1A1A1A"/>
-<img src="https://img.shields.io/badge/Software%20Development-0D0D0D?style=for-the-badge&logoColor=7F5AF0&labelColor=0D0D0D&color=1A1A1A"/>
-<img src="https://img.shields.io/badge/Problem%20Solving-0D0D0D?style=for-the-badge&logoColor=7F5AF0&labelColor=0D0D0D&color=1A1A1A"/>
-<img src="https://img.shields.io/badge/Open%20Source-0D0D0D?style=for-the-badge&logoColor=7F5AF0&labelColor=0D0D0D&color=1A1A1A"/>
-
-</div>
-
-<br/>
-
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Rocket.png" width="30"/> Featured Projects
-
-<table align="center" width="100%">
-
-<tr>
-<td width="50%" valign="top">
-
-### 🌾 Bhumiputra
-AI-powered **Smart Soil Analysis and Crop Recommendation System** that helps optimize agricultural decisions through machine learning insights.
-
-<sub>`Python` `Machine Learning` `Data Analysis`</sub>
-
-<a href="https://github.com/khushi325/Bhumiputra">
-<img src="https://img.shields.io/badge/View%20Repository-7F5AF0?style=for-the-badge&logo=github&logoColor=white&labelColor=0D0D0D"/>
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-### 🏠 House Price Prediction
-A **Machine Learning** project that predicts real estate prices using regression models trained on structured housing data.
-
-<sub>`Python` `Scikit-learn` `Pandas`</sub>
-
-<a href="https://github.com/khushi325/House-Price-Prediction">
-<img src="https://img.shields.io/badge/View%20Repository-7F5AF0?style=for-the-badge&logo=github&logoColor=white&labelColor=0D0D0D"/>
-</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 📚 Library Management System
-A robust desktop application for managing library operations, built with **Java** and connected to a **MySQL** database via JDBC.
-
-<sub>`Java` `JDBC` `MySQL`</sub>
-
-<a href="https://github.com/khushi325/Library-Management-System">
-<img src="https://img.shields.io/badge/View%20Repository-7F5AF0?style=for-the-badge&logo=github&logoColor=white&labelColor=0D0D0D"/>
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-### 🌐 Portfolio Website
-A personal portfolio designed to showcase projects, skills, and experience with a clean, modern aesthetic.
-
-<sub>`HTML` `CSS` `JavaScript`</sub>
-
-<a href="https://github.com/khushi325/Portfolio-Website">
-<img src="https://img.shields.io/badge/View%20Repository-7F5AF0?style=for-the-badge&logo=github&logoColor=white&labelColor=0D0D0D"/>
-</a>
-
-</td>
-</tr>
-
-</table>
-
-<br/>
-
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="30"/> GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=khushi325&show_icons=true&theme=radical&hide_border=true&bg_color=0D0D0D&title_color=7F5AF0&icon_color=7F5AF0&text_color=C9C9C9&ring_color=7F5AF0" width="49%"/>
-<img src="https://streak-stats.demolab.com?user=khushi325&theme=radical&hide_border=true&background=0D0D0D&ring=7F5AF0&fire=7F5AF0&currStreakLabel=7F5AF0&sideLabels=C9C9C9&dates=C9C9C9" width="49%"/>
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=khushi325&layout=compact&theme=radical&hide_border=true&bg_color=0D0D0D&title_color=7F5AF0&text_color=C9C9C9" width="49%"/>
-
-</div>
-
-<br/>
-
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Trophy.png" width="30"/> Trophy Case
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=khushi325&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10" width="100%"/>
-
-</div>
-
-<br/>
-
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Chart%20Increasing.png" width="30"/> Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=khushi325&theme=react-dark&bg_color=0D0D0D&color=7F5AF0&line=7F5AF0&point=FFFFFF&hide_border=true&area=true" width="100%"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<h4>Contribution Snake</h4>
-
-<img src="https://raw.githubusercontent.com/khushi325/khushi325/output/github-contribution-grid-snake-dark.svg" width="100%"/>
-
-<sub>Auto-generated via GitHub Actions using <a href="https://github.com/Platane/snk">Platane/snk</a> — add <code>.github/workflows/snake.yml</code> to your profile repo to activate.</sub>
-
-</div>
-
-<br/>
-
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Handshake.png" width="30"/> Let's Connect
-
-<div align="center">
-
-<a href="www.linkedin.com/in/khushi-krishna-1a4993378">
-<img src="https://img.shields.io/badge/LinkedIn-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=7F5AF0"/>
-</a>
-<a href="khushikrishna212@gmail.com">
-<img src="https://img.shields.io/badge/Email-0D0D0D?style=for-the-badge&logo=gmail&logoColor=7F5AF0"/>
-</a>
-<a href="https://github.com/khushi325">
-<img src="https://img.shields.io/badge/GitHub-0D0D0D?style=for-the-badge&logo=github&logoColor=7F5AF0"/>
-</a>
-
-<br/><br/>
-
-<i>"Simple. Useful. Built to last."</i>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,50:4C1D95,100:0D0D0D&height=150&section=footer"/>
-
-</div>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
