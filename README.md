@@ -1,4 +1,14 @@
-# 💫 About Me:
+# ✨ Turning ideas into intelligent solutions.
+
+---
+
+<h2 align="center">Hi, I'm Khushi 👋</h2>
+
+<p align="center">
+Building solutions that are simple, useful, and built to last.
+</p>
+
+---
 ### 🌸 About Me<br><br>- 💻 Building technology that makes everyday problems easier to solve.<br>- 🤖 Passionate about Artificial Intelligence, Data Science and Software Development.<br>- 🚀 Constantly exploring new technologies and creating meaningful projects.<br>- 🤝 Love collaborating, learning and sharing knowledge with the developer community.<br>- ⚡ Believe that consistency and curiosity build better developers.
 
 
